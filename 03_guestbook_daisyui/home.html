@@ -1,0 +1,40 @@
+{{< layout}}
+  {{$body}}
+    <div class='card bg-base-100 shadow-md'>
+      <form class='card-body' action='{{url:app:home}}' method='post'>
+        <h2 class='card-title'>Sign the guestbook</h2>
+        {{#error:name}}
+          <div role='alert' class='alert alert-error alert-soft'>{{error_message:name}}</div>
+        {{/error:name}}
+        {{#error:message}}
+          <div role='alert' class='alert alert-error alert-soft'>{{error_message:message}}</div>
+        {{/error:message}}
+        <fieldset class='fieldset'>
+          <legend class='fieldset-legend'>Name</legend>
+          <input type='text' name='name' class='input w-full' value='{{input:name}}' placeholder='Ada'>
+        </fieldset>
+        <fieldset class='fieldset'>
+          <legend class='fieldset-legend'>Message</legend>
+          <textarea name='message' class='textarea w-full' placeholder='Hello from here'>{{input:message}}</textarea>
+        </fieldset>
+        <div class='card-actions justify-end'>
+          <button type='submit' class='btn btn-primary'>Sign</button>
+        </div>
+      </form>
+    </div>
+
+    <h2 class='mt-8 mb-2 text-lg font-semibold'>Entries</h2>
+    {{^entries}}
+      <p class='text-base-content/60'>No entries yet. Be the first.</p>
+    {{/entries}}
+    {{#entries}}
+      <div class='chat chat-start'>
+        <div class='chat-header'>
+          {{name}}
+          <time class='text-xs opacity-50'>{{created_at}}</time>
+        </div>
+        <div class='chat-bubble chat-bubble-primary'>{{message}}</div>
+      </div>
+    {{/entries}}
+  {{/body}}
+{{/layout}}

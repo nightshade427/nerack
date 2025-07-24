@@ -1,0 +1,1 @@
+{{^finished}}`[mark done`{{url:app:todo}}`{{method:patch}}|finished=1]{{/finished}}{{#finished}}`[mark undone`{{url:app:todo}}`{{method:patch}}]{{/finished}}  {{title}}  `[delete`{{url:app:todo}}`{{method:delete}}]

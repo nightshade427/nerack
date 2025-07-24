@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Roundest (Nerack Version)</title>
+    <script src='{{public:htmx.min.js}}'></script>
+    <link rel='stylesheet' href='{{public:tailwind.css}}'>
+  </head>
+  <body hx-boost='true'>
+    <div class='bg-gray-950 text-white flex flex-col justify-between font-geist min-h-screen border-t-2 border-red-300'>
+      <nav class='flex flex-row justify-between items-center py-4 px-8'>
+        <div class='flex items-baseline'>
+          <a href='{{url:app:home}}' class='font-bold text-3xl'>
+            Round<span class='text-red-300'>est</span>
+          </a>
+          <p class='text-gray-400 font-extralight pl-2 text-2xl'>
+            (Nerack Version)
+          </p>
+        </div>
+        <div class='flex flex-row items-center gap-8'>
+          <a href='{{url:app:results}}' class='hover:underline text-lg'>Results</a>
+        </div>
+      </nav>
+      <main>
+        {{$body}}{{/body}}
+      </main>
+      <footer class='font-light text-center py-3 text-gray-500'>
+        <a href='https://code.nightshadecoder.dev/nightshade/nerack' target='_blank'>Gitea</a>
+      </footer>
+    </div>
+  </body>
+</html>

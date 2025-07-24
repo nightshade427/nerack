@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Link checker</title>
+    <link rel='stylesheet' href='{{public:styles.css}}'>
+  </head>
+  <body>
+    <h1>Link checker</h1>
+    <p>Each link is checked in the background when you add it, and again every hour.</p>
+    <form action='{{url:app:home}}' method='post'>
+      <input type='url' name='url' value='{{input:url}}' placeholder='https://example.com'>
+      <button type='submit'>check</button>
+      {{#error:url}}
+        <p class='error'>{{error_message:url}}</p>
+      {{/error:url}}
+    </form>
+    {{^links}}
+      <p>No links yet.</p>
+    {{/links}}
+    <ul>
+      {{#links}}
+        <li class='{{status}}'>
+          <a href='{{url}}'>{{url}}</a>
+          <span>{{status}}</span>
+          {{#checked_at}}<time>{{checked_at}}</time>{{/checked_at}}
+        </li>
+      {{/links}}
+    </ul>
+  </body>
+</html>

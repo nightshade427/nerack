@@ -1,0 +1,1 @@
+`07_todo` split into modules: `modules/todos/` and `modules/activity/` are folders of their own, sharing the root's `layout.html`. Creating a todo publishes the `todo_created` event (`#include <pubsub.h>`), which the activity module subscribes to, so the two never call each other.

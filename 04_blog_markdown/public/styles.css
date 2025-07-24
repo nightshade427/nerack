@@ -1,0 +1,6 @@
+body { font-family: Georgia, serif; line-height: 1.6; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+nav { display: flex; gap: 1rem; font-family: system-ui, sans-serif; margin-bottom: 2rem; }
+article { margin-bottom: 2rem; }
+time { color: #6b7280; }
+pre { background: #f3f4f6; padding: 1rem; overflow-x: auto; }
+code { font-size: 0.9em; }

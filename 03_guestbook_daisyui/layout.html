@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>{{$title}}Guestbook{{/title}}</title>
+    <link rel='stylesheet' href='{{public:tailwind.css}}'>
+  </head>
+  <body class='min-h-screen bg-base-200'>
+    <div class='navbar bg-base-100 shadow-sm'>
+      <div class='flex-1'>
+        <a href='{{url:app:home}}' class='btn btn-ghost text-xl'>Guestbook</a>
+      </div>
+      <label class='flex cursor-pointer items-center gap-2 px-4'>
+        <span class='text-sm'>dark</span>
+        <input type='checkbox' value='dark' class='toggle theme-controller' aria-label='dark theme'>
+      </label>
+    </div>
+    <main class='container mx-auto max-w-2xl p-4'>
+      {{$body}}{{/body}}
+    </main>
+  </body>
+</html>

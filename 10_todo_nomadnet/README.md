@@ -1,0 +1,1 @@
+`08_todo_datastar` over two protocols: the same todos as Micron pages over Reticulum (`#include <nomadnet.h>`, signed in with `nomadnet_auth`), for the same user. A todo added or checked over NomadNet is pushed to that user's open browser pages too, so one pipeline crosses protocols.

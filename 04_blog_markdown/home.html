@@ -1,0 +1,10 @@
+{{< layout}}
+  {{$body}}
+    {{#posts}}
+      <article>
+        <h2><a href='{{url:app:post}}'>{{title}}</a></h2>
+        <p><time>{{published_on}}</time> {{summary}}</p>
+      </article>
+    {{/posts}}
+  {{/body}}
+{{/layout}}
