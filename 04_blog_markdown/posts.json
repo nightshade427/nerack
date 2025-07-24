@@ -1,0 +1,11 @@
+[
+  {{#posts}}
+  {
+    "slug": {{slug}},
+    "title": {{title}},
+    "summary": {{summary}},
+    "published_on": {{published_on}},
+    "url": {{url:app:post}},
+  },
+  {{/posts}}
+]

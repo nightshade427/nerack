@@ -1,0 +1,1 @@
+The smallest app: one resource answering `hello world` as plain text, or `hello <name>` for `/?name=<name>` (`validate()` with a default). Templates can be inline, as in this and the next two examples.

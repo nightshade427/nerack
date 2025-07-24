@@ -1,0 +1,1 @@
+`07_todo` with Datastar (`#include <datastar.h>`): the page opens an SSE stream (`.sse`), and adding, checking, or deleting a todo pushes just that fragment (`datastar()`) to every page the user has open, with no reload.

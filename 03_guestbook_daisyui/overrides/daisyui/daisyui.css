@@ -1,0 +1,9 @@
+/* daisyUI's themes: light by default, dark when the system prefers it (or
+   the navbar toggle picks it), with the light theme's primary color changed. */
+@plugin "./daisyui.mjs" { themes: light --default, dark --prefersdark; }
+@plugin "./daisyui-theme.mjs" {
+  name: "light";
+  default: true;
+  --color-primary: #0f766e;
+  --color-primary-content: #f0fdfa;
+}

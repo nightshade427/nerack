@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+li { display: flex; gap: 1rem; padding: 0.25rem 0; }
+li a { flex: 1; overflow-wrap: anywhere; }
+.ok span { color: #15803d; }
+.broken span { color: #b91c1c; }
+.checking span, time { color: #6b7280; }
+.error { color: #b91c1c; }

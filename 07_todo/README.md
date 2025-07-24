@@ -1,0 +1,1 @@
+Todos for signed-in users: `#include <cookie_auth.h>` gives sign-in, `cookie_logged_in()` guards the pages and sets `user_id`, and every query filters by it. The next three examples grow this app one step at a time.
